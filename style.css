@@ -1,0 +1,541 @@
+:root {
+  --green-dark:  #02330f;  
+  --green-card:  #07490f;   
+  --green-text:  #02330f;
+  --yellow:      #e8e800;   
+  --white:       #ffffff;
+  --dot-active:  #1a0aa8;
+  --font:        "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --header-h:    210px;
+}
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+html { 
+    scroll-behavior: smooth; 
+    scroll-padding-top: var(--header-h); 
+}
+body { 
+    font-family: var(--font); 
+    background: var(--white); 
+    color: var(--green-text); 
+    
+}
+a { 
+    color: inherit; 
+    text-decoration: 
+    none; 
+}
+
+.site-header {
+  top: 0; z-index: 10;
+  display: flex; 
+  height: var(--header-h);
+  background: var(--white);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .35);
+  height: auto;
+}
+.brand { 
+    display: flex; 
+    align-items: center; 
+    padding: 0 20px 0 50px; 
+    flex: 0 0 480px; 
+}
+.brand img { 
+    width: 100%; 
+    max-width: 370px; 
+    height: auto; 
+}
+
+.header-right { 
+    flex: 1; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 6px;
+    
+}
+
+.topbar {
+  display: flex; 
+  align-items: center; 
+  gap: 48px;
+  height: 66px; 
+  padding: 0 14px 0 36px;
+  background: var(--green-dark); 
+  color: var(--white);
+  border-bottom-left-radius: 0; 
+  border-top-left-radius: 30px;
+  font-size: 24px; 
+  letter-spacing: 1px;
+}
+.search {
+  margin-left: auto; 
+  display: flex; 
+  align-items: center; 
+  gap: 8px;
+  border: 2px solid var(--white); 
+  border-radius: 30px; 
+  padding: 6px 18px;
+}
+.search input {
+  width: 90px; 
+  background: transparent; 
+  border: 0; 
+  outline: 0;
+  color: var(--white); 
+  font-size: 20px;
+}
+.search input::placeholder { 
+    color: var(--white); 
+    opacity: 1; }
+
+.nav {
+  flex: 1; 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-around;
+  padding: 0 24px 0 60px; 
+  font-size: 26px; 
+  line-height: 1.1; 
+  text-align: center;
+  letter-spacing: .5px;
+  
+}
+.nav a:hover { 
+    color: var(--green-card); 
+    text-decoration: underline; 
+}
+
+.hero {
+  height: 532px auto; 
+  display: flex; 
+  place-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  background:
+    linear-gradient(rgba(255,255,255,.55), rgba(255,255,255,.55)),
+    linear-gradient(#9db59f, #cfdccf);
+}
+.heroImage{
+display: flex;
+justify-content: center;
+align-items: center;
+border-style: solid;
+border-color: #02330f;
+margin-left: 50px;
+}
+
+.DNSCdescription{
+width: 90%;
+height: auto;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 10px;
+border-style: solid;
+border-radius: 25px;
+border-width: 1px;
+flex-direction: column;
+font-size: 25px;
+margin: 50px;
+}
+
+.DNSCdescription{
+display: flex;
+justify-content: center;
+text-align: justify;
+}
+
+.descriptionTitle{
+font-size: larger;
+font-weight: 900;
+
+
+}
+.hashtag {
+  font-size: 92px; 
+  font-weight: 900; 
+  color: var(--green-text);
+  padding: 4px 24px; 
+  background: rgba(2, 51, 15, .12);
+  margin: 50px;
+  margin-bottom: 0;
+}
+
+.vmc {
+  background: var(--green-dark); 
+  padding: 66px 122px 66px;
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 100px;
+  justify-content: center;
+ 
+}
+.vmc-card {
+  display: grid; 
+  place-items: center; 
+  height: 204px;
+  background: var(--green-card); 
+  color: var(--white);
+  border-radius: 18px; 
+  text-align: center;
+  font-size: 50px; 
+  font-weight: 900; 
+  line-height: .95;
+  padding: 20px auto;
+  
+}
+.vmc-card:hover {
+   background: #0b6316; 
+  }
+
+.about {
+  padding: 24px 240px 44px; 
+  text-align: center; 
+  color: var(--white);
+  background:
+    linear-gradient(rgba(2,51,15,.9), rgba(2,51,15,.9)),
+    var(--green-dark);
+
+}
+.about h2 { color: var(--yellow); 
+    font-size: 100px; 
+    font-weight: 900; 
+    font-style: italic; 
+    line-height: 1.1; 
+}
+.about p  { 
+    margin-top: 36px; 
+    font-size: 40px; 
+    font-weight: 300; 
+    line-height: 1.38;
+}
+
+.school-pictures {
+  position: relative;
+   padding: 0 0 40px;
+}
+.school-pictures h2 {
+  position: relative;
+  z-index: 2; 
+  text-align: center;
+  font-size: 150px; 
+  font-weight: 900; 
+  line-height: 1.9; 
+  letter-spacing: -6px;
+  color: var(--green-text);
+}
+.tiles {
+  position: absolute; 
+  left: 0; 
+  right: 0; 
+  top: 0; 
+  height: 344px;
+  display: grid; 
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 6px; 
+  padding: 0 12px;
+}
+.tile { 
+    background: var(--white); 
+    
+}  
+.tagline {
+  text-align: right;
+  padding: 0 14px; 
+  font-size: 28px; 
+  font-weight: 700;
+  color: var(--green-text);
+}
+
+.carousel {
+  position: relative; 
+  height: 800px; 
+  overflow: hidden;
+  background: linear-gradient(90deg, #fafafa 0%, #c3d3be 55%, #6f9460 100%);
+  width: 100%;
+ 
+}
+
+
+
+.slide {
+  position: absolute; 
+  inset: 0; 
+  display: grid; 
+  place-items: center;
+  opacity: 0; 
+  transition: opacity .5s;
+  background-size: cover; 
+  background-position: center;
+}
+.slide.active { 
+    opacity: 1; 
+  
+}
+.slide h2 {
+  font-size: 330px; 
+  font-weight: 900; 
+  color: var(--white);
+  text-shadow: 6px 6px 6px rgba(0,0,0,.25); 
+  letter-spacing: -8px;
+}
+.dots {
+  position: absolute; 
+  bottom: 70px; 
+  left: 0; 
+  right: 0;
+  display: flex; 
+  justify-content: center; 
+  gap: 14px;
+}
+.dot {
+  width: 24px; 
+  height: 24px; 
+  border-radius: 50%; 
+  border: 0; 
+  cursor: pointer;
+  background: var(--white);
+}
+.dot.active { 
+    background: var(--dot-active); 
+}
+
+.spacer { height: 1px; }
+
+
+/* ===== RESPONSIVE (tablet / phone) ===== */
+@media (max-width: 1100px) {
+  :root { --header-h: auto; }
+  .site-header { flex-direction: column; height: auto; position: static; }
+  .brand { flex: none; padding: 16px; justify-content: center; }
+  .brand img { max-width: 260px; }
+  .topbar { font-size: 14px; gap: 14px; height: auto; padding: 10px 16px; flex-wrap: wrap; border-radius: 0; }
+  .nav { font-size: 16px; padding: 12px; flex-wrap: wrap; gap: 14px; }
+  .hero { height: 320px; }
+  .hashtag { font-size: 40px; }
+  .vmc { grid-template-columns: 1fr; gap: 20px; padding: 30px 20px; }
+  .vmc-card { height: 130px; font-size: 48px; }
+  .about { padding: 20px; }
+  .about h2 { font-size: 48px; }
+  .about p  { font-size: 22px; }
+  .school-pictures h2 { font-size: 56px; letter-spacing: -2px; line-height: 2.2; }
+  .tiles { height: 160px; }
+  .tagline { font-size: 16px; }
+  .carousel { height: 420px; margin-top: 0;}
+  .slide h2 { font-size: 90px; letter-spacing: -3px; background-position: center center;}
+  .video { width: 100%; height: auto; }
+  .dots { bottom: 24px; }
+  .academicBody .Profile{flex-direction: column; height: auto;}
+  .ProfileFlex .reverseProfile{flex-direction: column; height: auto;}
+  .acadslogo{font-size: 40px; margin: 10px; text-align: center;}
+  .gallerymain .schoollogo{ margin-top: 50px;}
+  .picturecontainer{ width: auto; height: auto;}
+  .gallerymain .schoollogo{font-size: 90px; }
+  .hero{flex-direction: column; height: auto; }
+  .heroImage{margin-left: 0; margin-top: 20px;}
+  body .gallerymain{ margin-top: 0;}
+  .descriptionTitle{ text-align: center;}
+}
+
+
+video {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+
+#news-section {
+    width: 80%;
+    margin: 45px auto;
+    transform: perspective(1000px);
+    
+}
+
+#news-section h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #123d25;
+    margin-bottom: 55px;
+}
+
+.news-container {
+    display: grid;
+    grid-template-columns: 1.45fr 1.5fr;
+    gap: 22px;
+    width: 100%;
+
+}
+
+
+.featured-news {
+    width: 100%;
+}
+
+.featured-news img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.featured-news h3 {
+    color: #173f29;
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 17px 5px;
+}
+
+.news-card img:hover,
+.featured-news img:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 900px) {
+
+    .news-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-news img {
+        height: 400px;
+    }
+
+    .news-card img {
+        height: 400px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .news-section {
+        width: 92%;
+    }
+
+    .news-section h1 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .other-news {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-news img {
+        height: 280px;
+    }
+
+    .news-card img {
+        height: 280px;
+    }
+}
+
+
+
+.footer{
+  background-color: var(--green-dark);
+  color: var(--white);
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  bottom: 0;
+ border-top: 1px solid var(--green-card);
+ width: 100%;
+
+}
+
+
+
+
+/* vision mession core values*/
+
+.background {
+    width: 100%;
+    min-height: 100vh;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.65),
+            rgba(255, 255, 255, 0.65)
+        ),
+        url("visiontempo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 40px 0;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.vision-container {
+    width: 78%;
+    min-height: 490px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(12, 68, 35, 0.1),
+        rgba(10, 65, 31, 0.97) 18%,
+        rgba(10, 65, 31, 0.97) 82%,
+        rgba(12, 68, 35, 0.1)
+    );
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.vision-container h1 {
+    color: #ffff00;
+    font-size: 55px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.4);
+}
+
+.vision-container p {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    line-height: 1.3;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.vision-container ul {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.3;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.tagline {
+    position: absolute;
+    bottom: 45px;
+    right: 6%;
+
+    color: #104d27;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+@media (max-width: 768px) {
+
+    .vision-container {width: 95%;min-height: 350px;}
+    .vision-container h1 {font-size: 32px;}
+    .vision-container p { font-size: 17px;}
+}
